@@ -1,0 +1,29 @@
+# Student Performance Analysis System
+
+## Objective
+This project analyzes student data to understand how study hours 
+and attendance influence marks using data preprocessing, 
+feature engineering, and statistical analysis.
+
+## Dataset Description
+- StudyHours: Number of hours studied per day
+- Attendance: Attendance percentage
+- Marks: Marks scored by the student
+
+## Steps Performed
+1. Data Loading
+2. Data Cleaning
+3. Feature Engineering
+4. Data Analysis
+5. Group-Based Analysis
+
+## Key Insights
+1. High attendance strongly correlates with better marks
+2. Study hours alone are not sufficient
+3. EffortScore (StudyHours x Attendance) is the strongest predictor
+4. Low performers have significantly lower attendance
+5. Very high study hours (7h+) yield the best average marks
+
+## How to Run
+pip install -r requirements.txt
+python main.py
